@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Sharifzoda Bilol — Backend Architect · AI Architecture Specialist · Full-Stack Developer" width="100%">
+<img src="assets/hero.svg" alt="Sharifzoda Bilol — Backend Architect · Founder of Mintaka" width="100%">
 
 <br>
 
@@ -17,7 +17,7 @@
 Backend architect from Dushanbe, Tajikistan. Most of my time goes into Rust, Go and C: designing high-load platforms for fintech, telecom and government, then squeezing them until they run well on low-end Android phones over unstable networks. The rest goes into teaching teams how Unix, security and applied AI actually work.
 
 -  &nbsp;**Head of Software Department** at **Azal Telecommunications** — architecture and technical enablement for enterprise and government-scale systems
--  &nbsp;**Co-Founder & CEO** at **4Byte** — a software company shipping across platforms, systems and SaaS for B2C, B2B and B2G
+-  &nbsp;**Founder** at **Mintaka** — a software company shipping across platforms, systems and SaaS for B2C, B2B and B2G
 -  &nbsp;**Backend Architect** at **Koinoti Nav** — Rust + Next.js, high-load systems, and a security-first Linux distribution for enterprise partners
 -  &nbsp;B.Sc. Computer Science (RTSU) · CCNA · Cisco Certified Instructor · AZ-900 · AI-900
 
@@ -168,7 +168,7 @@ My portfolio and living CV. Animated React + Vite front end with the CV exported
 
 ## Off the keyboard
 
-Astrophysics · Mathematics · Chess · Guitar · Poems · Philosophy · Bodybuilding · Knitting · the occasional round of CS2
+Astrophysics · Mathematics · Chess · Card games · Guitar · Poems · Philosophy · Bodybuilding · Knitting
 
 <br>
 
