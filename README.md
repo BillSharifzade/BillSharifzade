@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" width="100%" alt="Sharifzoda Bilol, above a year of GitHub contributions drawn in text characters">
 </picture>
 
-**Backend architect in Dushanbe, Tajikistan.** I build the parts of a system that are not allowed to fall over, mostly in Rust, Go and C. Head of Software at Azal Telecommunications, founder of [Mintaka](https://dchr.koinotinav.com/mintaka/en/studio/).
+**Backend architect in Dushanbe, Tajikistan.** I build the parts of a system that are not allowed to fall over, mostly in Rust, Go and TypeScript. Head of Software at Azal Telecommunications, founder of [Mintaka](https://dchr.koinotinav.com/mintaka/en/studio/).
 
 [Website](https://billsharifzade.github.io/) · [CV](https://billsharifzade.github.io/cv/Sharifzoda_Bilol_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/bilal-sharifzade-555bba35a/) · [Telegram](https://t.me/knight_of_bonnie) · [Email](mailto:sharifzadebilal@gmail.com)
 
