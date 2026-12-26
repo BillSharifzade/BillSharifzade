@@ -27,6 +27,21 @@ Takes a candidate from registration through AI-generated tests to hire, on the w
 **[Competency matrix](https://github.com/BillSharifzade/HR_Progress)** · Go, PostgreSQL, React<br>
 Several assessors score each employee against a matrix, and the gaps become learning groups.
 
+### Ten programs in Rust
+
+Each is named after something in the sky.
+
+- **[pleiades](https://github.com/BillSharifzade/pleiades)** · Encrypted private network, [as fast as WireGuard on one laptop](https://github.com/BillSharifzade/pleiades/blob/main/docs/BENCHMARKS.md#through-the-daemon).
+- **[protostar](https://github.com/BillSharifzade/protostar)** · Runs language models on an ordinary processor, with no ML framework underneath.
+- **[bellatrix](https://github.com/BillSharifzade/bellatrix)** · Sandbox for programs you don’t trust. [33 of 33 escape attempts stopped](https://github.com/BillSharifzade/bellatrix/blob/main/README.md#the-siege).
+- **[umbra](https://github.com/BillSharifzade/umbra)** · Encrypted backups. [300 MiB saved in 0.72 s, restic 1.79 s](https://github.com/BillSharifzade/umbra/blob/main/docs/BENCHMARKS.md#last-run).
+- **[castor](https://github.com/BillSharifzade/castor)** · Replicated Redis-protocol store. [366,272 simulated crashes, no wrong answer](https://github.com/BillSharifzade/castor/blob/main/README.md#what-has-been-checked).
+- **[spica](https://github.com/BillSharifzade/spica)** · HTTP load tester that a frozen server can’t fool. [270,016 requests a second](https://github.com/BillSharifzade/spica/blob/main/docs/BENCHMARKS.md#peak-throughput-closed-loop).
+- **[proxima](https://github.com/BillSharifzade/proxima)** · One address in front of several AI providers, with a spending limit for each key.
+- **[antares](https://github.com/BillSharifzade/antares)** · Network intrusion sensor. [178 of 195 planted attacks found](https://github.com/BillSharifzade/antares/blob/main/docs/EVALUATION.md#result).
+- **[altair](https://github.com/BillSharifzade/altair)** · Vector search. [0.05 ms a query over 100,000 items](https://github.com/BillSharifzade/altair/blob/main/README.md#measured-results).
+- **[cepheid](https://github.com/BillSharifzade/cepheid)** · Metrics database that plays your service as music, so you can hear a problem start.
+
 ### Tools
 
 Rust · Go · C · Zig · Python · TypeScript · PostgreSQL · Redis · Kafka · Docker · Linux
