@@ -1,4 +1,4 @@
-name: Refresh banner
+name: Refresh pictures
 
 on:
   schedule:
@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: 20
 
-      - run: node scripts/banner.mjs
+      - run: node scripts/banner.mjs && node scripts/languages.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_LOGIN: ${{ github.repository_owner }}
@@ -36,7 +36,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
+          git add assets README.md
           git diff --cached --quiet && exit 0
-          git commit -m "chore: refresh banner"
+          git commit -m "chore: refresh pictures"
           git push

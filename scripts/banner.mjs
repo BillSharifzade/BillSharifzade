@@ -4,38 +4,17 @@
 //
 //   GITHUB_TOKEN=... node scripts/banner.mjs
 //
-// Zero dependencies, Node 20+. The lettering is JetBrains Mono (SIL OFL 1.1),
-// kept as outlines in glyphs.json so the image never depends on a font.
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { GLYPHS, MARKS, THEMES, github, r } from './common.mjs'
 
-import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-
-const LOGIN = process.env.GH_LOGIN || 'BillSharifzade'
-const TOKEN = process.env.GITHUB_TOKEN
-if (!TOKEN) throw new Error('GITHUB_TOKEN is not set')
-
-const GLYPHS = JSON.parse(readFileSync(new URL('./glyphs.json', import.meta.url), 'utf8'))
-const MARKS = ['·', '=', 'x', '0', '8', '@']
-const THEMES = {
-  dark: { name: '#f4f4f4', days: ['#3a3f46', '#6e737a', '#8f949b', '#b3b7bc', '#d9dbde', '#ffffff'] },
-  light: { name: '#0b0b0c', days: ['#c9ced4', '#a0a5ab', '#7d8288', '#5a5e63', '#36393d', '#000000'] },
-}
-
-const res = await fetch('https://api.github.com/graphql', {
-  method: 'POST',
-  headers: { Authorization: `bearer ${TOKEN}`, 'Content-Type': 'application/json', 'User-Agent': 'profile-banner' },
-  body: JSON.stringify({
-    query: `query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar {
-      weeks { contributionDays { weekday contributionCount } } } } } }`,
-    variables: { login: LOGIN },
-  }),
-})
-const json = await res.json()
-if (!res.ok || json.errors) throw new Error(JSON.stringify(json.errors ?? json))
-const weeks = json.data.user.contributionsCollection.contributionCalendar.weeks.map((w) => w.contributionDays)
+const { user } = await github(
+  `query($login: String!) { user(login: $login) { contributionsCollection { contributionCalendar {
+    weeks { contributionDays { weekday contributionCount } } } } } }`
+)
+const weeks = user.contributionsCollection.contributionCalendar.weeks.map((w) => w.contributionDays)
 
 const busiest = Math.max(1, ...weeks.flat().map((d) => d.contributionCount))
 const level = (n) => (n ? Math.min(5, 1 + Math.floor((Math.log(n + 1) / Math.log(busiest + 1)) * 4.999)) : 0)
-const r = (n) => Math.round(n * 100) / 100
 
 const W = 846
 const NAME = 'SHARIFZODA BILOL'

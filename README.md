@@ -42,6 +42,17 @@ Each is named after something in the sky.
 - **[altair](https://github.com/BillSharifzade/altair)** · Vector search. [0.05 ms a query over 100,000 items](https://github.com/BillSharifzade/altair/blob/main/README.md#measured-results).
 - **[cepheid](https://github.com/BillSharifzade/cepheid)** · Metrics database that plays your service as music, so you can hear a problem start.
 
+### Languages
+
+<picture>
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/languages-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="assets/languages-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" width="100%" alt="37 repositories, 16 mostly Rust, 29 MB of code, 1,165 contributions in the last year. By share of code: Rust 34%, TypeScript 26%, Go 12%, Python 7%, JavaScript 5%, CSS 5%, Kotlin 3%, Swift 1%.">
+</picture>
+
+Each column is one of my public repositories, oldest first. The heavier the mark, the more code in that language.
+
 ### Tools
 
 Rust · Go · C · Zig · Python · TypeScript · PostgreSQL · Redis · Kafka · Docker · Linux
